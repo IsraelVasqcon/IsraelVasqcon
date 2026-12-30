@@ -1,4 +1,5 @@
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f44f2054-8b6c-43f8-a77c-0059e1ccc6a5" />
+<img width="1500" height="1020" alt="image" src="https://github.com/user-attachments/assets/f44f2054-8b6c-43f8-a77c-0059e1ccc6a5" />
+
 
 
 Hello, I'm Israel Siqueira :)
